@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES6", // Specify the ECMAScript target version
+    "module": "commonjs", // Specify module code generation
+    "outDir": "./dist", // Output directory for compiled files
+    "rootDir": ".", // Source directory for TypeScript files
+    "strict": true, // Enable all strict type-checking options
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "typeRoots": ["./src/@types", "./node_modules/@types"],
+    "baseUrl": "./",
+    "paths": {
+      "@src/*": ["src/*"],
+      "@config/*": ["src/config/*"],
+      "@constants/*": ["src/constants/*"],
+      "@dto/*": ["src/dtos/*"],
+      "@helpers/*": ["src/helpers/*"],
+      "@middlewares/*": ["src/middlewares/*"],
+      "@models/*": ["src/models/*"],
+      "@repositories/*": ["src/repositories/*"],
+      "@routes/*": ["src/routes/*"],
+      "@controllers/*": ["src/controllers/*"],
+      "@services/*": ["src/services/*"],
+      "@utils/*": ["src/utils/*"],
+      "@validation/*": ["src/validation/*"],
+      "@lookup/*": ["src/modules/lookup-models/*"],
+      "@mutual-services/*": ["src/modules/mutual-services/*"]
+    }
+  },
+  "include": [
+    "src/**/*",
+    "app.ts",
+    "server.ts",
+    "tsconfig.json",
+    "package.json"
+  ],
+  "exclude": ["node_modules"]
+}
